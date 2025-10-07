@@ -1,0 +1,208 @@
+
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>GM.com - Moda com Personalidade</title>
+<style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f8f9fa;
+      margin: 0;
+    }
+    header {
+      background: linear-gradient(135deg, #000000, #ead216);
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    nav {
+      background-color: #0d47a1;
+      text-align: center;
+      padding: 10px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 30px;
+    }
+    .produto {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+    .produto:hover {
+      transform: scale(1.03);
+    }
+    .produto img {
+      width: 100%;
+      border-radius: 12px 12px 0 0;
+    }
+    .produto-details {
+      padding: 15px;
+      text-align: center;
+    }
+    .produto-details button {
+      background-color: #25D366;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    .produto-details button:hover {
+      opacity: 0.9;
+    }
+    footer {
+      background-color: #222;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+<header>
+<h1>GM.com</h1>
+<p>Moda com personalidade. Vista-se com atitude!</p>
+</header><section style="padding:30px; text-align:center; font-size:18px; background-color:#fffbea; border-radius:12px; margin:20px; box-shadow:0 4px 10px rgba(0,0,0,0.1);">A GM.com é muito mais do que uma loja de roupas, é um verdadeiro estilo de vida! Nossa missão é levar moda com personalidade e autenticidade para quem deseja se destacar em qualquer ocasião. Trabalhamos com peças de alta qualidade, conforto e design exclusivo, sempre acompanhando as últimas tendências. Cada produto é pensado com carinho para que você se sinta confiante, elegante e único. Comprar na GM.com é ter a certeza de encontrar variedade, preço justo e um atendimento diferenciado que coloca você em primeiro lugar. Experimente vestir-se com atitude, experimente GM.com!</section>
+<nav>
+<a href="#">Início</a>
+<a href="#">Coleção</a>
+<a href="#">Ofertas</a>
+<a href="#pix">Pagamento</a>
+</nav>
+<div class="container">
+<div class="produto">
+<img alt="conjunto short jeans e camisa preta" src="imagens/img_base64_1.jpeg"/>
+<div class="produto-details">
+<h3>conjunto short jeans e camisa preta</h3>
+<p>R$ 79.90</p>
+<button onclick="window.open('https://wa.me/5579996572332?text=Olá!%20Tenho%20interesse%20na%20Roupa%20Estilosa%2025.', '_blank')">WhatsApp</button>
+<button onclick="window.location.href='#pix'" style="margin-top:8px;">Pagar com PIX</button>
+</div>
+</div>
+<div class="produto">
+<img alt="T-shirt, saia preta, cinto dourado, bota preta" src="imagens/img_base64_2.jpeg"/>
+<div class="produto-details">
+<h3>T-shirt, saia preta, cinto dourado, bota preta</h3>
+<p>R$ 189.90</p>
+<button onclick="window.open('https://wa.me/5579996572332?text=Olá!%20Tenho%20interesse%20na%20Roupa%20Estilosa%2026.', '_blank')">WhatsApp</button>
+<button onclick="window.location.href='#pix'" style="margin-top:8px;">Pagar com PIX</button>
+</div>
+</div>
+<div class="produto">
+<img alt="Roupa 27" src="imagens/img_base64_3.jpeg"/>
+<div class="produto-details">
+<h3>conjunto blusa de manga com decote, saia preta, bolsa dourada e bota preta com salto</h3>
+<p>R$ 200.90</p>
+<button onclick="window.open('https://wa.me/5579996572332?text=Olá!%20Tenho%20interesse%20na%20Roupa%20Estilosa%2027.', '_blank')">WhatsApp</button>
+<button onclick="window.location.href='#pix'" style="margin-top:8px;">Pagar com PIX</button>
+</div>
+</div>
+<div class="produto">
+<img alt="Conjunto Blusa de Manga, Saia Xadres, Bota e Bolsa" src="imagens/img_base64_4.jpeg"/>
+<div class="produto-details">
+<h3>Conjunto Blusa de Manga, Saia Xadres, Bota e Bolsa</h3>
+<p>R$ 176.90</p>
+<button onclick="window.open('https://wa.me/5579996572332?text=Olá!%20Tenho%20interesse%20na%20Roupa%20Estilosa%2028.', '_blank')">WhatsApp</button>
+<button onclick="window.location.href='#pix'" style="margin-top:8px;">Pagar com PIX</button>
+</div>
+</div>
+<div class="produto">
+<img alt="Camisas" src="imagens/img_base64_5.jpeg"/>
+<div class="produto-details">
+<h3>Camisas</h3>
+<p>R$ 49.90 cada</p>
+<button onclick="window.open('https://wa.me/5579996572332?text=Olá!%20Tenho%20interesse%20na%20Roupa%20Estilosa%2029.', '_blank')">WhatsApp</button>
+<button onclick="window.location.href='#pix'" style="margin-top:8px;">Pagar com PIX</button>
+</div>
+</div>
+<div class="produto">
+<img alt="Camisas Polo" src="imagens/img_base64_6.jpeg"/>
+<div class="produto-details">
+<h3>Camisas Polo</h3>
+<p>R$ 69.90 cada</p>
+<button onclick="window.open('https://wa.me/5579996572332?text=Olá!%20Tenho%20interesse%20na%20Roupa%20Estilosa%2030.', '_blank')">WhatsApp</button>
+<button onclick="window.location.href='#pix'" style="margin-top:8px;">Pagar com PIX</button>
+</div>
+</div>
+<div class="produto">
+<img alt="Bermudas jeans sem detalhes de rasgos" src="imagens/img_base64_7.jpeg"/>
+<div class="produto-details">
+<h3>Bermudas jeans sem detalhes de rasgos</h3>
+<p>R$ 50.90 cada</p>
+<button onclick="window.open('https://wa.me/5579996572332?text=Olá!%20Tenho%20interesse%20na%20Roupa%20Estilosa%2031.', '_blank')">WhatsApp</button>
+<button onclick="window.location.href='#pix'" style="margin-top:8px;">Pagar com PIX</button>
+</div>
+</div>
+<div class="produto">
+<img alt="Bermudas jeans" src="imagens/img_base64_8.jpeg"/>
+<div class="produto-details">
+<h3>Bermudas jeans</h3>
+<p>R$ 55.90 cada</p>
+<button onclick="window.open('https://wa.me/5579996572332?text=Olá!%20Tenho%20interesse%20na%20Roupa%20Estilosa%2032.', '_blank')">WhatsApp</button>
+<button onclick="window.location.href='#pix'" style="margin-top:8px;">Pagar com PIX</button>
+</div>
+</div>
+<div class="produto">
+<img alt="Roupa 33" src="imagens/img_base64_9.jpeg"/>
+<div class="produto-details">
+<h3>Conjunto Bermuda jeans e Camisa creme</h3>
+<p>R$ 99.90</p>
+<button onclick="window.open('https://wa.me/5579996572332?text=Olá!%20Tenho%20interesse%20na%20Roupa%20Estilosa%2033.', '_blank')">WhatsApp</button>
+<button onclick="window.location.href='#pix'" style="margin-top:8px;">Pagar com PIX</button>
+</div>
+</div>
+</div>
+<section id="pix" style="text-align: center; padding: 40px;">
+<h2>Pagamento via PIX</h2>
+<p>Escaneie o QR Code abaixo ou copie a chave:</p>
+<img alt="QR Code PIX" src="qrcode_pix.png" style="max-width:200px; margin: 20px auto; display: block;"/>
+<p style="font-size: 1.2em; font-weight: bold;">091.912.025-31</p>
+<button onclick="navigator.clipboard.writeText('091.912.025-31')" style="margin-top: 15px; padding: 10px 20px; background-color: #1976d2; color: white; border: none; border-radius: 6px; font-size: 1em;">
+      Copiar Chave PIX
+    </button>
+</section>
+<div style="text-align: center; margin-top: 20px;">
+<button onclick="mostrarProgramadores()" style="padding: 10px 20px; font-weight: bold; border: none; border-radius: 5px; background-color: #005bb5; color: white; cursor: pointer;">
+    Apresentar Programadores
+  </button>
+</div>
+<div id="programadores" style="display: none; margin: 20px auto; max-width: 600px; padding: 20px; background-color: #e3f2fd; border-radius: 10px; text-align: center; font-size: 18px;">
+<h2>Programadores</h2>
+<p>👩‍💻 Otavio Pinto Lemos</p>
+<p>👨‍💻 José Adriel </p>
+<p>👨‍💻 Lilian Luyse </p>
+<p>👩‍💻 thiphany Wanny</p>
+<p>👨‍💻 Maria Andrade </p>
+<p>👨‍💻 Kauã Everton </p>
+<p>👨‍💻 José Willians </p>
+<img src="imagens/img_base64_10.png"/>
+<img src="imagens/img_base64_11.png"/>
+<img src="imagens/img_base64_12.png"/>
+</div>
+<script>
+  function mostrarProgramadores() {
+    const secao = document.getElementById("programadores");
+    secao.style.display = secao.style.display === "none" ? "block" : "none";
+  }
+</script>
+<section id="pix" style="padding:30px; text-align:center; background-color:#e8f5e9; border-radius:12px; margin:20px; box-shadow:0 4px 10px rgba(0,0,0,0.1);"><h2>Pagamento via PIX</h2><p>Escaneie o QR Code abaixo ou utilize a chave PIX para realizar o pagamento:</p><img src="imagens/img_base64_13.png" style="width:200px; margin:20px;"/><p style="font-weight:bold; font-size:20px;">Chave PIX: 091.912.025-31</p></section><footer>
+<p>© 2025 GM.com . Todos os direitos reservados.</p>
+</footer>
+</body>
+</html>

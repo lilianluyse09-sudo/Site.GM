@@ -1,0 +1,219 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GM.com - Moda com Personalidade</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f8f9fa;
+      margin: 0;
+    }
+    header {
+      background: linear-gradient(135deg, #000000, #ead216);
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    nav {
+      background-color: #0d47a1;
+      text-align: center;
+      padding: 10px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 30px;
+    }
+    .produto {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+    .produto:hover {
+      transform: scale(1.03);
+    }
+    .produto img {
+      width: 100%;
+      border-radius: 12px 12px 0 0;
+    }
+    .produto-details {
+      padding: 15px;
+      text-align: center;
+    }
+    .produto-details button {
+      background-color: #25D366;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    .produto-details button:hover {
+      opacity: 0.9;
+    }
+    footer {
+      background-color: #222;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>GM.com</h1>
+    <p>Moda com personalidade. Vista-se com atitude!</p>
+  </header>
+
+  <nav>
+    <a href="#">Início</a>
+    <a href="#">Coleção</a>
+    <a href="#">Ofertas</a>
+    <a href="#pix">Pagamento</a>
+  </nav>
+
+  <div class="container">
+    
+    <div class="produto">
+      <img src="produto_1.jpg" alt="Roupa 25">
+      <div class="produto-details">
+        <h3>Roupa Estilosa 25</h3>
+        <p>R$ 124.90</p>
+        <button onclick="window.open('https://wa.me/5579996572332?text=Olá!%20Tenho%20interesse%20na%20Roupa%20Estilosa%2025.', '_blank')">WhatsApp</button>
+        <button style="margin-top:8px;" onclick="window.location.href='#pix'">Pagar com PIX</button>
+      </div>
+    </div>
+    <div class="produto">
+      <img src="produto_2.jpg" alt="Roupa 26">
+      <div class="produto-details">
+        <h3>Roupa Estilosa 26</h3>
+        <p>R$ 125.90</p>
+        <button onclick="window.open('https://wa.me/5579996572332?text=Olá!%20Tenho%20interesse%20na%20Roupa%20Estilosa%2026.', '_blank')">WhatsApp</button>
+        <button style="margin-top:8px;" onclick="window.location.href='#pix'">Pagar com PIX</button>
+      </div>
+    </div>
+    <div class="produto">
+      <img src="produto_3.jpg" alt="Roupa 27">
+      <div class="produto-details">
+        <h3>Roupa Estilosa 27</h3>
+        <p>R$ 126.90</p>
+        <button onclick="window.open('https://wa.me/5579996572332?text=Olá!%20Tenho%20interesse%20na%20Roupa%20Estilosa%2027.', '_blank')">WhatsApp</button>
+        <button style="margin-top:8px;" onclick="window.location.href='#pix'">Pagar com PIX</button>
+      </div>
+    </div>
+    <div class="produto">
+      <img src="produto_4.jpg" alt="Conjunto Blusa de Manga, Saia Xadres, Bota e Bolsa">
+      <div class="produto-details">
+        <h3>Conjunto Blusa de Manga, Saia Xadres, Bota e Bolsa</h3>
+        <p>R$ 127.90</p>
+        <button onclick="window.open('https://wa.me/5579996572332?text=Olá!%20Tenho%20interesse%20na%20Roupa%20Estilosa%2028.', '_blank')">WhatsApp</button>
+        <button style="margin-top:8px;" onclick="window.location.href='#pix'">Pagar com PIX</button>
+      </div>
+    </div>
+    <div class="produto">
+      <img src="produto_5.jpg" alt="Camisas">
+      <div class="produto-details">
+        <h3>Camisas</h3>
+        <p>R$ 128.90</p>
+        <button onclick="window.open('https://wa.me/5579996572332?text=Olá!%20Tenho%20interesse%20na%20Roupa%20Estilosa%2029.', '_blank')">WhatsApp</button>
+        <button style="margin-top:8px;" onclick="window.location.href='#pix'">Pagar com PIX</button>
+      </div>
+    </div>
+    <div class="produto">
+      <img src="produto_6.jpg" alt="Camisas Polo">
+      <div class="produto-details">
+        <h3>Camisas Polo</h3>
+        <p>R$ 129.90</p>
+        <button onclick="window.open('https://wa.me/5579996572332?text=Olá!%20Tenho%20interesse%20na%20Roupa%20Estilosa%2030.', '_blank')">WhatsApp</button>
+        <button style="margin-top:8px;" onclick="window.location.href='#pix'">Pagar com PIX</button>
+      </div>
+    </div>
+    <div class="produto">
+      <img src="produto_7.jpg" alt="Bermudas jeans sem detalhes de rasgos">
+      <div class="produto-details">
+        <h3>Bermudas jeans sem detalhes de rasgos</h3>
+        <p>R$ 130.90</p>
+        <button onclick="window.open('https://wa.me/5579996572332?text=Olá!%20Tenho%20interesse%20na%20Roupa%20Estilosa%2031.', '_blank')">WhatsApp</button>
+        <button style="margin-top:8px;" onclick="window.location.href='#pix'">Pagar com PIX</button>
+      </div>
+    </div>
+    <div class="produto">
+      <img src="produto_8.jpg" alt="Bermudas jeans">
+      <div class="produto-details">
+        <h3>Bermudas jeans</h3>
+        <p>R$ 55.90</p>
+        <button onclick="window.open('https://wa.me/5579996572332?text=Olá!%20Tenho%20interesse%20na%20Roupa%20Estilosa%2032.', '_blank')">WhatsApp</button>
+        <button style="margin-top:8px;" onclick="window.location.href='#pix'">Pagar com PIX</button>
+      </div>
+    </div>
+    <div class="produto">
+      <img src="produto_9.jpg" alt="Roupa 33">
+      <div class="produto-details">
+        <h3>Conjunto Bermuda jeans e Camisa creme</h3>
+        <p>R$ 132.90</p>
+        <button onclick="window.open('https://wa.me/5579996572332?text=Olá!%20Tenho%20interesse%20na%20Roupa%20Estilosa%2033.', '_blank')">WhatsApp</button>
+        <button style="margin-top:8px;" onclick="window.location.href='#pix'">Pagar com PIX</button>
+      </div>
+    </div>
+  </div>
+
+  <section id="pix" style="text-align: center; padding: 40px;">
+    <h2>Pagamento via PIX</h2>
+    <p>Escaneie o QR Code abaixo ou copie a chave:</p>
+    <img src="qrcode_pix.png" alt="QR Code PIX" style="max-width:200px; margin: 20px auto; display: block;">
+    <p style="font-size: 1.2em; font-weight: bold;">091.912.025-31</p>
+    <button onclick="navigator.clipboard.writeText('091.912.025-31')" style="margin-top: 15px; padding: 10px 20px; background-color: #1976d2; color: white; border: none; border-radius: 6px; font-size: 1em;">
+      Copiar Chave PIX
+    </button>
+  </section>
+<div style="text-align: center; margin-top: 20px;">
+  <button onclick="mostrarProgramadores()" style="padding: 10px 20px; font-weight: bold; border: none; border-radius: 5px; background-color: #005bb5; color: white; cursor: pointer;">
+    Apresentar Programadores
+  </button>
+</div>
+
+<div id="programadores" style="display: none; margin: 20px auto; max-width: 600px; padding: 20px; background-color: #e3f2fd; border-radius: 10px; text-align: center; font-size: 18px;">
+  <h2>Programadores</h2>
+  <p>👩‍💻 Otavio Pinto Lemos</p>
+	  <p>👨‍💻 José Adriel </p>
+		 <p>👨‍💻 Lilian Luyse </p>
+			 <p>👩‍💻 thiphany Wanny</p>
+	 			 <p>👨‍💻 Maria Andrade </p>
+					 <p>👨‍💻 Kauã Everton </p>
+						 <p>👨‍💻 José Willians </p>
+
+
+	<img src="produto_10.jpg" />
+	<img src="produto_11.jpg" />
+	<img src="produto_12.jpg" />	
+</div>
+
+<script>
+  function mostrarProgramadores() {
+    const secao = document.getElementById("programadores");
+    secao.style.display = secao.style.display === "none" ? "block" : "none";
+  }
+</script>
+
+
+  <footer>
+    <p>&copy; 2025 GM.com . Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>

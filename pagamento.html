@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pagamento - GM.com</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f8f9fa;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    header {
+      background: linear-gradient(135deg, #000000, #ead216);
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+    }
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 30px;
+      text-align: center;
+    }
+    .pix-box {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      max-width: 400px;
+      width: 100%;
+    }
+    .pix-box h2 {
+      margin-bottom: 15px;
+    }
+    .pix-box img {
+      width: 200px;
+      margin: 15px 0;
+    }
+    .pix-key {
+      font-weight: bold;
+      background: #f1f1f1;
+      padding: 10px;
+      border-radius: 6px;
+      margin: 15px 0;
+      word-wrap: break-word;
+    }
+    button {
+      background-color: #25D366;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    button:hover {
+      opacity: 0.9;
+    }
+    footer {
+      background-color: #222;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: auto;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Pagamento com PIX</h1>
+    <p>Finalize sua compra de forma rápida e segura!</p>
+  </header>
+
+  <main>
+    <div class="pix-box" id="pix">
+      <h2>Escaneie o QR Code ou copie a chave PIX</h2>
+      <img src="img/qrcode-pix.png" alt="QR Code do PIX">
+      <p class="pix-key" id="chavePix">seuemail@exemplo.com</p>
+      <button onclick="copiarPix()">Copiar chave PIX</button>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 GM.com - Todos os direitos reservados</p>
+  </footer>
+
+  <script>
+    function copiarPix() {
+      const chave = document.getElementById("chavePix").innerText;
+      navigator.clipboard.writeText(chave).then(() => {
+        alert("Chave PIX copiada com sucesso!");
+      });
+    }
+  </script>
+
+</body>
+</html>

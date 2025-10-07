@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coleção - GM.com</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f8f9fa;
+      margin: 0;
+    }
+    header {
+      background: linear-gradient(135deg, #000000, #ead216);
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+    }
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 30px;
+    }
+    article.produto {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+    article.produto:hover {
+      transform: scale(1.03);
+    }
+    article.produto img {
+      width: 100%;
+      border-radius: 12px 12px 0 0;
+    }
+    .produto-details {
+      padding: 15px;
+      text-align: center;
+    }
+    .produto-details h2 {
+      margin: 10px 0;
+      font-size: 18px;
+    }
+    .produto-details p {
+      font-size: 16px;
+      color: #333;
+      margin-bottom: 10px;
+    }
+    footer {
+      background-color: #222;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Coleção GM.com</h1>
+    <p>Confira os produtos da nossa coleção!</p>
+  </header>
+
+  <main class="container">
+    <article class="produto">
+      <img src="img/produto1.jpg" alt="Camiseta estilosa preta">
+      <div class="produto-details">
+        <h2>Camiseta Estilosa</h2>
+        <p>R$ 79,90</p>
+      </div>
+    </article>
+
+    <article class="produto">
+      <img src="img/produto2.jpg" alt="Tênis moderno branco">
+      <div class="produto-details">
+        <h2>Tênis Moderno</h2>
+        <p>R$ 199,90</p>
+      </div>
+    </article>
+
+    <article class="produto">
+      <img src="img/produto3.jpg" alt="Jaqueta jeans azul">
+      <div class="produto-details">
+        <h2>Jaqueta Jeans</h2>
+        <p>R$ 149,90</p>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 GM.com - Todos os direitos reservados</p>
+  </footer>
+
+</body>
+</html>
